@@ -81,7 +81,7 @@
                         {
                           "id": "vtv1-s4",
                           "name": "Server 4",
-                          "url": "https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8",
+                          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/master.m3u8",
                           "type": "hls",
                           "default": false,
                           "enableP2P": false,
@@ -93,7 +93,7 @@
                         {
                           "id": "vtv1-s5",
                           "name": "Server 5",
-                          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/master.m3u8",
+                          "url": "https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8",
                           "type": "hls",
                           "default": false,
                           "enableP2P": false,
@@ -645,18 +645,6 @@
                         {
                           "id": "vtv6-s2",
                           "name": "Server 2",
-                          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6/master.m3u8",
-                          "type": "hls",
-                          "default": false,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        },
-                        {
-                          "id": "vtv6-s3",
-                          "name": "Server 3",
                           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=10043",
                           "type": "hls",
                           "default": false,
@@ -905,6 +893,18 @@
                           "remote_data": null,
                           "request_headers": null,
                           "comments": null
+                        },
+                        {
+                          "id": "vtv10-s2",
+                          "name": "Server 2",
+                          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6/master.m3u8",
+                          "type": "hls",
+                          "default": false,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
                         }
                       ]
                     }
@@ -1102,7 +1102,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "TV1",
+          "tvg_id": "n-tv-hd-de",
           "tvg_logo": "https://s7771.cdn.mytvnet.vn/vimages/8c/ce/ee/e7/79/98/8cee7-phtv1hd-channel-unkn.png",
           "sources": [
             {
@@ -1151,7 +1151,7 @@
           "type": "single",
           "enable_detail": true,
           "tvg_id": "ZHTV-2",
-          "tvg_logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/HTV2%20-%20Vie%20CHANNEL%20HD.png",
+          "tvg_logo": "https://s7768.cdn.mytvnet.vn/vimages/a0/07/73/39/9e/e6/a0739-phtv2hd-channel-unkn.png",
           "sources": [
             {
               "id": "htv2-src-1",
@@ -1171,7 +1171,7 @@
                         {
                           "id": "htv2-s1",
                           "name": "Server 1",
-                          "url": "https://HaNoiIPTV.short.gy/HaNoiIPTV-HTV2_HD",
+                          "url": "https://tv.vietanhtv.top/vieon/vieon.php?id=vie-channel-htv2-hd",
                           "type": "hls",
                           "default": true,
                           "enableP2P": false,
@@ -1183,7 +1183,7 @@
                         {
                           "id": "htv2-s2",
                           "name": "Server 2",
-                          "url": "https://rd.locket.top/tv360.m3u8?id=htv2",
+                          "url": "https://HaNoiIPTV.short.gy/HaNoiIPTV-HTV2_HD",
                           "type": "hls",
                           "default": false,
                           "enableP2P": false,
@@ -1195,6 +1195,18 @@
                         {
                           "id": "htv2-s3",
                           "name": "Server 3",
+                          "url": "https://rd.locket.top/tv360.m3u8?id=htv2",
+                          "type": "hls",
+                          "default": false,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        },
+                        {
+                          "id": "htv2-s4",
+                          "name": "Server 4",
                           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=191",
                           "type": "hls",
                           "default": false,
@@ -1282,7 +1294,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "TV3",
+          "tvg_id": "n-tv-hd-de",
           "tvg_logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/HTV3.jpg",
           "sources": [
             {
@@ -1683,18 +1695,6 @@
                           "remote_data": null,
                           "request_headers": null,
                           "comments": null
-                        },
-                        {
-                          "id": "htv9-s3",
-                          "name": "Server 3",
-                          "url": "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/hcmtv/playlist.m3u8",
-                          "type": "hls",
-                          "default": false,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
                         }
                       ]
                     }
@@ -1714,7 +1714,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "TV9",
+          "tvg_id": "n-tv-hd-de",
           "tvg_logo": "https://img-zlr1.tv360.vn/image1/2020_09_23/1600822390705/a9fc59138d3b_640_360.png",
           "sources": [
             {
@@ -2833,6 +2833,18 @@
                           "remote_data": null,
                           "request_headers": null,
                           "comments": null
+                        },
+                        {
+                          "id": "on-football-s2",
+                          "name": "Server 2",
+                          "url": "https://livevlisctcdnw.seenow.vn/mean/BONGDA_HD/manifest.mpd",
+                          "type": "hls",
+                          "default": false,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
                         }
                       ]
                     }
@@ -2925,7 +2937,7 @@
           "type": "single",
           "enable_detail": true,
           "tvg_id": "",
-          "tvg_logo": "https://i.imgur.com/BGF2I58.png",
+          "tvg_logo": "https://img-zlr1.tv360.vn/image1/2023/04/28/09/1682650320416/f57f4fd63788_480_270.png",
           "sources": [
             {
               "id": "on-golf-src-1",
@@ -2945,9 +2957,21 @@
                         {
                           "id": "on-golf-s1",
                           "name": "Server 1",
-                          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=169",
+                          "url": "https://livevlisctcdnw.seenow.vn/mean/THETHAO_GOLF_HD/manifest.mpd",
                           "type": "hls",
                           "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        },
+                        {
+                          "id": "on-golf-s2",
+                          "name": "Server 2",
+                          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=169",
+                          "type": "hls",
+                          "default": false,
                           "enableP2P": false,
                           "subtitles": null,
                           "remote_data": null,
@@ -3345,7 +3369,7 @@
           "type": "single",
           "enable_detail": true,
           "tvg_id": "",
-          "tvg_logo": "https://img-ali1.tv360.vn/image1/2021/09/07/16/1631007494845/516efb158133_640_360.png",
+          "tvg_logo": "https://i.imgur.com/MPNlpzb.png",
           "sources": [
             {
               "id": "on-phim-việt-src-1",
@@ -3421,6 +3445,18 @@
                           "remote_data": null,
                           "request_headers": null,
                           "comments": null
+                        },
+                        {
+                          "id": "on-sports-s2",
+                          "name": "Server 2",
+                          "url": "https://livevlisctcdnw.seenow.vn/livesnv2/THETHAO_HD/manifest.mpd",
+                          "type": "hls",
+                          "default": false,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
                         }
                       ]
                     }
@@ -3469,6 +3505,18 @@
                           "remote_data": null,
                           "request_headers": null,
                           "comments": null
+                        },
+                        {
+                          "id": "on-sports-news-s2",
+                          "name": "Server 2",
+                          "url": "https://livevlisctcdnw.seenow.vn/mean/THETHAO_TINTUC_HD/manifest.mpd",
+                          "type": "hls",
+                          "default": false,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
                         }
                       ]
                     }
@@ -3512,6 +3560,18 @@
                           "url": "https://HaNoiIPTV.short.gy/HaNoiIPTV-ON_Sports_Plus_HD_du_phong",
                           "type": "hls",
                           "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        },
+                        {
+                          "id": "on-sports+-s2",
+                          "name": "Server 2",
+                          "url": "https://livevlisctcdnw.seenow.vn/livesnv2/HAY_TV/manifest.mpd",
+                          "type": "hls",
+                          "default": false,
                           "enableP2P": false,
                           "subtitles": null,
                           "remote_data": null,
@@ -4578,7 +4638,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "trace-sport-stars",
+          "tvg_id": "TRACE Sport Stars",
           "tvg_logo": "https://i.imgur.com/FabFP5A.png",
           "sources": [
             {
@@ -6032,6 +6092,66 @@
           ]
         },
         {
+          "id": "viju+-comedy",
+          "name": "VIJU+ COMEDY",
+          "description": null,
+          "label": null,
+          "image": null,
+          "display": "default",
+          "type": "single",
+          "enable_detail": true,
+          "tvg_id": "vip-comedy",
+          "tvg_logo": "https://i.imgur.com/YoNOFu7.png",
+          "sources": [
+            {
+              "id": "viju+-comedy-src-1",
+              "name": "Source 1",
+              "image": null,
+              "contents": [
+                {
+                  "id": "viju+-comedy-content-1",
+                  "name": "Content 1",
+                  "image": null,
+                  "streams": [
+                    {
+                      "id": "viju+-comedy-stream-1",
+                      "name": "Main",
+                      "image": null,
+                      "stream_links": [
+                        {
+                          "id": "viju+-comedy-s1",
+                          "name": "Server 1",
+                          "url": "https://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8",
+                          "type": "hls",
+                          "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        },
+                        {
+                          "id": "viju+-comedy-s2",
+                          "name": "Server 2",
+                          "url": "https://stream2.somon.tv/vipcomedy/tracks-v1a1/mono.m3u8",
+                          "type": "hls",
+                          "default": false,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "remote_data": null
+            }
+          ]
+        },
+        {
           "id": "viju+-megahit",
           "name": "VIJU+ MEGAHIT",
           "description": null,
@@ -6110,6 +6230,54 @@
                           "id": "viju+-premiere-s1",
                           "name": "Server 1",
                           "url": "https://flussonic.mkpnet.ru/tv-e107d21a90cb808f/video.m3u8",
+                          "type": "hls",
+                          "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "remote_data": null
+            }
+          ]
+        },
+        {
+          "id": "viju+-serial",
+          "name": "VIJU+ SERIAL",
+          "description": null,
+          "label": null,
+          "image": null,
+          "display": "default",
+          "type": "single",
+          "enable_detail": true,
+          "tvg_id": "vip-serial",
+          "tvg_logo": "https://i.imgur.com/8yXZET5.png",
+          "sources": [
+            {
+              "id": "viju+-serial-src-1",
+              "name": "Source 1",
+              "image": null,
+              "contents": [
+                {
+                  "id": "viju+-serial-content-1",
+                  "name": "Content 1",
+                  "image": null,
+                  "streams": [
+                    {
+                      "id": "viju+-serial-stream-1",
+                      "name": "Main",
+                      "image": null,
+                      "stream_links": [
+                        {
+                          "id": "viju+-serial-s1",
+                          "name": "Server 1",
+                          "url": "https://stream2.somon.tv/vipserial/tracks-v1a1/mono.m3u8",
                           "type": "hls",
                           "default": true,
                           "enableP2P": false,
@@ -7070,7 +7238,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "france-24",
+          "tvg_id": "France 24",
           "tvg_logo": "https://m.media-amazon.com/images/I/81oryzEMf-L.png",
           "sources": [
             {
@@ -7682,7 +7850,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "animal-planet-eu",
+          "tvg_id": "Animal Planet",
           "tvg_logo": "https://r2.epg.io.vn/2026-09-17/140.png",
           "sources": [
             {
@@ -7886,7 +8054,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "axn-pl",
+          "tvg_id": "AXN",
           "tvg_logo": "https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/axn.png",
           "sources": [
             {
@@ -8054,7 +8222,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "bbc-earth",
+          "tvg_id": "BBC Earth",
           "tvg_logo": "https://i.ytimg.com/vi/0jFG4yuzMRo/maxresdefault.jpg",
           "sources": [
             {
@@ -8243,7 +8411,7 @@
                         {
                           "id": "bbc-news-s3",
                           "name": "Server 3",
-                          "url": "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/iptv_hd_abr_v1.m3u8",
+                          "url": "http://cdn4.skygo.mn/live/disk1/BBC_News/HLSv3-FTA/BBC_News.m3u8",
                           "type": "hls",
                           "default": false,
                           "enableP2P": false,
@@ -8255,7 +8423,7 @@
                         {
                           "id": "bbc-news-s4",
                           "name": "Server 4",
-                          "url": "http://cdn4.skygo.mn/live/disk1/BBC_News/HLSv3-FTA/BBC_News.m3u8",
+                          "url": "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/iptv_hd_abr_v1.m3u8",
                           "type": "hls",
                           "default": false,
                           "enableP2P": false,
@@ -8282,7 +8450,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "bbc",
+          "tvg_id": "BBC World News",
           "tvg_logo": "https://i.ytimg.com/vi/jL2fsQB9J-g/maxresdefault.jpg",
           "sources": [
             {
@@ -8471,7 +8639,7 @@
                         {
                           "id": "bloomberg-s3",
                           "name": "Server 3",
-                          "url": "https://66e4bbba.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQmxvb21iZXJnVFZQbHVzX0hMUw/playlist.m3u8",
+                          "url": "https://bloomberg.com/media-manifest/streams/asia.m3u8",
                           "type": "hls",
                           "default": false,
                           "enableP2P": false,
@@ -8483,7 +8651,7 @@
                         {
                           "id": "bloomberg-s4",
                           "name": "Server 4",
-                          "url": "https://bloomberg.com/media-manifest/streams/asia.m3u8",
+                          "url": "https://66e4bbba.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQmxvb21iZXJnVFZQbHVzX0hMUw/playlist.m3u8",
                           "type": "hls",
                           "default": false,
                           "enableP2P": false,
@@ -8510,7 +8678,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "cartoon-network",
+          "tvg_id": "Cartoon Network",
           "tvg_logo": "https://freight.cargo.site/w/1200/i/3cf72163d993c4d87263e6d4990ec4ccdd1e14b09ce89e6e35dee1de83ef4985/CN.jpg",
           "sources": [
             {
@@ -8678,7 +8846,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "cgtn",
+          "tvg_id": "CGTN",
           "tvg_logo": "https://i.ytimg.com/vi/twB_6GV5AM8/hq720.jpg",
           "sources": [
             {
@@ -8810,7 +8978,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "cinemax",
+          "tvg_id": "CINEMAX",
           "tvg_logo": "https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/cinemax.png",
           "sources": [
             {
@@ -8990,7 +9158,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "cnn",
+          "tvg_id": "CNN",
           "tvg_logo": "https://deadline.com/wp-content/uploads/2020/09/CNN-Logo.jpg",
           "sources": [
             {
@@ -9024,18 +9192,6 @@
                           "id": "cnn-s2",
                           "name": "Server 2",
                           "url": "https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8",
-                          "type": "hls",
-                          "default": false,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        },
-                        {
-                          "id": "cnn-s3",
-                          "name": "Server 3",
-                          "url": "https://ext.cdn.nashnet.tv/228.0.0.75/index.m3u8",
                           "type": "hls",
                           "default": false,
                           "enableP2P": false,
@@ -9158,7 +9314,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "discovery-channel",
+          "tvg_id": "Discovery Channel",
           "tvg_logo": "https://s72140.cdn.mytvnet.vn/vimages/c7/7f/fc/c6/69/9b/c7fc6-pdiscoveryhd-channel-unkn.png",
           "sources": [
             {
@@ -9618,6 +9774,54 @@
           ]
         },
         {
+          "id": "dw-deutsche-welle",
+          "name": "DW DEUTSCHE WELLE",
+          "description": null,
+          "label": null,
+          "image": null,
+          "display": "default",
+          "type": "single",
+          "enable_detail": true,
+          "tvg_id": "",
+          "tvg_logo": "https://img-zlr1.tv360.vn/image1/2022/05/10/15/1652170991466/3334568ab702_480_270.png",
+          "sources": [
+            {
+              "id": "dw-deutsche-welle-src-1",
+              "name": "Source 1",
+              "image": null,
+              "contents": [
+                {
+                  "id": "dw-deutsche-welle-content-1",
+                  "name": "Content 1",
+                  "image": null,
+                  "streams": [
+                    {
+                      "id": "dw-deutsche-welle-stream-1",
+                      "name": "Main",
+                      "image": null,
+                      "stream_links": [
+                        {
+                          "id": "dw-deutsche-welle-s1",
+                          "name": "Server 1",
+                          "url": "https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8",
+                          "type": "hls",
+                          "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "remote_data": null
+            }
+          ]
+        },
+        {
           "id": "fashion",
           "name": "FASHION",
           "description": null,
@@ -9890,7 +10094,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "hbo-hd",
+          "tvg_id": "HBO",
           "tvg_logo": "https://i.pinimg.com/originals/8b/02/00/8b020050690f955ccb306cdf51324aea.png",
           "sources": [
             {
@@ -9938,7 +10142,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "history",
+          "tvg_id": "HISTORY",
           "tvg_logo": "https://img-zlr1.tv360.vn/image1/2024/06/03/22/1717427367441/869de47c9504_640_360.png",
           "sources": [
             {
@@ -9978,6 +10182,54 @@
           ]
         },
         {
+          "id": "hollywood-classic",
+          "name": "HOLLYWOOD CLASSIC",
+          "description": null,
+          "label": null,
+          "image": null,
+          "display": "default",
+          "type": "single",
+          "enable_detail": true,
+          "tvg_id": "",
+          "tvg_logo": "https://i.postimg.cc/kM0TNDzx/Hollywood-Classics.png",
+          "sources": [
+            {
+              "id": "hollywood-classic-src-1",
+              "name": "Source 1",
+              "image": null,
+              "contents": [
+                {
+                  "id": "hollywood-classic-content-1",
+                  "name": "Content 1",
+                  "image": null,
+                  "streams": [
+                    {
+                      "id": "hollywood-classic-stream-1",
+                      "name": "Main",
+                      "image": null,
+                      "stream_links": [
+                        {
+                          "id": "hollywood-classic-s1",
+                          "name": "Server 1",
+                          "url": "https://livevlisctcdnw.seenow.vn/mean/HC/manifest.mpd",
+                          "type": "hls",
+                          "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "remote_data": null
+            }
+          ]
+        },
+        {
           "id": "kbs-world",
           "name": "KBS WORLD",
           "description": null,
@@ -9986,7 +10238,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "kbs-world",
+          "tvg_id": "KBS World",
           "tvg_logo": "https://img.hplus.com.vn/728x409/banner/2018/06/05/654179-KBS.png",
           "sources": [
             {
@@ -10490,7 +10742,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "tlc",
+          "tvg_id": "TLC",
           "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/1280px-TLC_Logo.svg.png",
           "sources": [
             {
@@ -10682,7 +10934,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "warner-pl",
+          "tvg_id": "Warner TV",
           "tvg_logo": "https://s7774.cdn.mytvnet.vn/vimages/6b/ba/a3/36/60/0a/6ba36-pwarnerhd-channel-unkn.png",
           "sources": [
             {
@@ -10764,54 +11016,6 @@
                           "id": "warner-bros-s1",
                           "name": "Server 1",
                           "url": "http://gg.gg/HaNoiIPTV-Warner_TV_HD",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "wion",
-          "name": "WION",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "",
-          "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/WION_news_Logo.svg/140px-WION_news_Logo.svg.png",
-          "sources": [
-            {
-              "id": "wion-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "wion-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "wion-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "wion-s1",
-                          "name": "Server 1",
-                          "url": "https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8",
                           "type": "hls",
                           "default": true,
                           "enableP2P": false,
@@ -11177,18 +11381,6 @@
                           "remote_data": null,
                           "request_headers": null,
                           "comments": null
-                        },
-                        {
-                          "id": "cần-thơ-1-s3",
-                          "name": "Server 3",
-                          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=47",
-                          "type": "hls",
-                          "default": false,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
                         }
                       ]
                     }
@@ -11232,6 +11424,18 @@
                           "url": "https://live.canthotv.vn/live/tv/chunklist_w693005420.m3u8",
                           "type": "hls",
                           "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        },
+                        {
+                          "id": "cần-thơ-1-báo-và-ptth-thành-phố-cần-thơ-s2",
+                          "name": "Server 2",
+                          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=47",
+                          "type": "hls",
+                          "default": false,
                           "enableP2P": false,
                           "subtitles": null,
                           "remote_data": null,
@@ -11297,18 +11501,6 @@
                           "remote_data": null,
                           "request_headers": null,
                           "comments": null
-                        },
-                        {
-                          "id": "cần-thơ-2-s3",
-                          "name": "Server 3",
-                          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=61",
-                          "type": "hls",
-                          "default": false,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
                         }
                       ]
                     }
@@ -11352,6 +11544,18 @@
                           "url": "https://live.canthotv.vn/cs2/live.stream/chunklist_w1497265452.m3u8",
                           "type": "hls",
                           "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        },
+                        {
+                          "id": "cần-thơ-2-báo-và-ptth-thành-phố-cần-thơ-s2",
+                          "name": "Server 2",
+                          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=61",
+                          "type": "hls",
+                          "default": false,
                           "enableP2P": false,
                           "subtitles": null,
                           "remote_data": null,
@@ -11417,18 +11621,6 @@
                           "remote_data": null,
                           "request_headers": null,
                           "comments": null
-                        },
-                        {
-                          "id": "cần-thơ-3-s3",
-                          "name": "Server 3",
-                          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=84",
-                          "type": "hls",
-                          "default": false,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
                         }
                       ]
                     }
@@ -11472,6 +11664,18 @@
                           "url": "https://live.canthotv.vn/cs3/tv/chunklist_w1003748170.m3u8",
                           "type": "hls",
                           "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        },
+                        {
+                          "id": "cần-thơ-3-báo-và-ptth-thành-phố-cần-thơ-s2",
+                          "name": "Server 2",
+                          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=84",
+                          "type": "hls",
+                          "default": false,
                           "enableP2P": false,
                           "subtitles": null,
                           "remote_data": null,
@@ -12569,18 +12773,6 @@
                           "remote_data": null,
                           "request_headers": null,
                           "comments": null
-                        },
-                        {
-                          "id": "qngtv1-th-quảng-ngãi-1-s2",
-                          "name": "Server 2",
-                          "url": "https://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/playlist.m3u8",
-                          "type": "hls",
-                          "default": false,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
                         }
                       ]
                     }
@@ -13180,8 +13372,8 @@
           ]
         },
         {
-          "id": "th-vĩnh-long-4",
-          "name": "TH VĨNH LONG 4",
+          "id": "thp3",
+          "name": "THP3",
           "description": null,
           "label": null,
           "image": null,
@@ -13189,27 +13381,27 @@
           "type": "single",
           "enable_detail": true,
           "tvg_id": "",
-          "tvg_logo": "https://i.imgur.com/JWDsJxB.png",
+          "tvg_logo": "https://freem3u.xyz/static/images/diaphuong/caicach/haiphong3.png",
           "sources": [
             {
-              "id": "th-vĩnh-long-4-src-1",
+              "id": "thp3-src-1",
               "name": "Source 1",
               "image": null,
               "contents": [
                 {
-                  "id": "th-vĩnh-long-4-content-1",
+                  "id": "thp3-content-1",
                   "name": "Content 1",
                   "image": null,
                   "streams": [
                     {
-                      "id": "th-vĩnh-long-4-stream-1",
+                      "id": "thp3-stream-1",
                       "name": "Main",
                       "image": null,
                       "stream_links": [
                         {
-                          "id": "th-vĩnh-long-4-s1",
+                          "id": "thp3-s1",
                           "name": "Server 1",
-                          "url": "https://tv.vietanhtv.top/vieon/vieon.php?id=thvl4-hd",
+                          "url": "https://cdn.thhp.vn/live/28548ca35823d41426d8b3da7ed82bdab13/playlist.m3u8",
                           "type": "hls",
                           "default": true,
                           "enableP2P": false,
@@ -14073,9 +14265,21 @@
                         {
                           "id": "đnnrtv3-báo-và-ptth-đồng-nai-s1",
                           "name": "Server 1",
-                          "url": "https://1.org.vn/dnrtv3",
+                          "url": "https://tv.vietanhtv.top/vieon/vieon.php?id=dong-nai-3",
                           "type": "hls",
                           "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        },
+                        {
+                          "id": "đnnrtv3-báo-và-ptth-đồng-nai-s2",
+                          "name": "Server 2",
+                          "url": "https://1.org.vn/dnrtv3",
+                          "type": "hls",
+                          "default": false,
                           "enableP2P": false,
                           "subtitles": null,
                           "remote_data": null,
@@ -14561,6 +14765,18 @@
                           "remote_data": null,
                           "request_headers": null,
                           "comments": null
+                        },
+                        {
+                          "id": "đồng-nai-2-s3",
+                          "name": "Server 3",
+                          "url": "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/playlist.m3u8",
+                          "type": "hls",
+                          "default": false,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
                         }
                       ]
                     }
@@ -14758,6 +14974,54 @@
                           "id": "ортрк-12-канал-s1",
                           "name": "Server 1",
                           "url": "http://gtrkomsk-live.cdnvideo.ru/gtrkomsk/gtrkomsk.smil/tracks-v1a1/mono.m3u8",
+                          "type": "hls",
+                          "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "remote_data": null
+            }
+          ]
+        },
+        {
+          "id": "сибирь-24",
+          "name": "СИБИРЬ 24",
+          "description": null,
+          "label": null,
+          "image": null,
+          "display": "default",
+          "type": "single",
+          "enable_detail": true,
+          "tvg_id": "sibir24",
+          "tvg_logo": "https://i.imgur.com/WxU6QUB.png",
+          "sources": [
+            {
+              "id": "сибирь-24-src-1",
+              "name": "Source 1",
+              "image": null,
+              "contents": [
+                {
+                  "id": "сибирь-24-content-1",
+                  "name": "Content 1",
+                  "image": null,
+                  "streams": [
+                    {
+                      "id": "сибирь-24-stream-1",
+                      "name": "Main",
+                      "image": null,
+                      "stream_links": [
+                        {
+                          "id": "сибирь-24-s1",
+                          "name": "Server 1",
+                          "url": "http://live-gtrk.smotrim.ru/vgtrk/novosibirsk/sibir24-hd/track_105_2da7a401/chunklist.m3u8",
                           "type": "hls",
                           "default": true,
                           "enableP2P": false,
@@ -16432,54 +16696,6 @@
           ]
         },
         {
-          "id": "nghệ-an",
-          "name": "NGHỆ AN",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "",
-          "tvg_logo": "https://img-evg1.tv360.vn/image1/2020_09_23/1600821989411/75bfb004e210_480_270.png",
-          "sources": [
-            {
-              "id": "nghệ-an-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "nghệ-an-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "nghệ-an-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "nghệ-an-s1",
-                          "name": "Server 1",
-                          "url": "https://tv.locket.top/tv360.m3u8?id=nghean",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
           "id": "ntv-báo-và-ptth-nghệ-an",
           "name": "NTV BÁO VÀ PTTH NGHỆ AN",
           "description": null,
@@ -16558,54 +16774,6 @@
                           "id": "ntv-th-nghệ-an-s1",
                           "name": "Server 1",
                           "url": "https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/chunklist.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "ovaa",
-          "name": "OVAA",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "",
-          "tvg_logo": "https://i.postimg.cc/sD3KQQ9P/Ovaa-TV-logo.png",
-          "sources": [
-            {
-              "id": "ovaa-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "ovaa-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "ovaa-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "ovaa-s1",
-                          "name": "Server 1",
-                          "url": "http://vod.tuva.ru/ovaa/tracks-v1a1/mono.m3u8",
                           "type": "hls",
                           "default": true,
                           "enableP2P": false,
@@ -16809,7 +16977,7 @@
                         {
                           "id": "quảng-ngãi-s2",
                           "name": "Server 2",
-                          "url": "https://rd.locket.top/tv360.m3u8?id=quangngai",
+                          "url": "https://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/playlist.m3u8",
                           "type": "hls",
                           "default": false,
                           "enableP2P": false,
@@ -16821,6 +16989,18 @@
                         {
                           "id": "quảng-ngãi-s3",
                           "name": "Server 3",
+                          "url": "https://rd.locket.top/tv360.m3u8?id=quangngai",
+                          "type": "hls",
+                          "default": false,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        },
+                        {
+                          "id": "quảng-ngãi-s4",
+                          "name": "Server 4",
                           "url": "https://live-hq.evgcdn.net/live/285aaa79b4b265a457d81bb72bc32e2c114/chunklist.m3u8",
                           "type": "hls",
                           "default": false,
@@ -17080,6 +17260,54 @@
           ]
         },
         {
+          "id": "thp",
+          "name": "THP",
+          "description": null,
+          "label": null,
+          "image": null,
+          "display": "default",
+          "type": "single",
+          "enable_detail": true,
+          "tvg_id": "",
+          "tvg_logo": "https://freem3u.xyz/static/images/diaphuong/haiphong.png",
+          "sources": [
+            {
+              "id": "thp-src-1",
+              "name": "Source 1",
+              "image": null,
+              "contents": [
+                {
+                  "id": "thp-content-1",
+                  "name": "Content 1",
+                  "image": null,
+                  "streams": [
+                    {
+                      "id": "thp-stream-1",
+                      "name": "Main",
+                      "image": null,
+                      "stream_links": [
+                        {
+                          "id": "thp-s1",
+                          "name": "Server 1",
+                          "url": "https://cdn.thhp.vn/live/285a4c99665fdf84e94956c66bc7dc7eb5d/playlist.m3u8",
+                          "type": "hls",
+                          "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "remote_data": null
+            }
+          ]
+        },
+        {
           "id": "thp-báo-và-ptth-hải-phòng",
           "name": "THP BÁO VÀ PTTH HẢI PHÒNG",
           "description": null,
@@ -17253,21 +17481,9 @@
                         {
                           "id": "tn-th-tây-ninh-s1",
                           "name": "Server 1",
-                          "url": "https://live.mediatech.vn/live/2851dc2c9af68834814a89e61db0faee561/playlist.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        },
-                        {
-                          "id": "tn-th-tây-ninh-s2",
-                          "name": "Server 2",
                           "url": "https://live.mediatech.vn/live/2851dc2c9af68834814a89e61db0faee561/chunklist.m3u8",
                           "type": "hls",
-                          "default": false,
+                          "default": true,
                           "enableP2P": false,
                           "subtitles": null,
                           "remote_data": null,
@@ -17776,6 +17992,54 @@
           ]
         },
         {
+          "id": "аист-тв",
+          "name": "АИСТ ТВ",
+          "description": null,
+          "label": null,
+          "image": null,
+          "display": "default",
+          "type": "single",
+          "enable_detail": true,
+          "tvg_id": "",
+          "tvg_logo": "https://i.postimg.cc/NGPzMpKB/AIST-TV.png",
+          "sources": [
+            {
+              "id": "аист-тв-src-1",
+              "name": "Source 1",
+              "image": null,
+              "contents": [
+                {
+                  "id": "аист-тв-content-1",
+                  "name": "Content 1",
+                  "image": null,
+                  "streams": [
+                    {
+                      "id": "аист-тв-stream-1",
+                      "name": "Main",
+                      "image": null,
+                      "stream_links": [
+                        {
+                          "id": "аист-тв-s1",
+                          "name": "Server 1",
+                          "url": "http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8",
+                          "type": "hls",
+                          "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "remote_data": null
+            }
+          ]
+        },
+        {
           "id": "бст",
           "name": "БСТ",
           "description": null,
@@ -17904,6 +18168,66 @@
                           "url": "https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/1.m3u8",
                           "type": "hls",
                           "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "remote_data": null
+            }
+          ]
+        },
+        {
+          "id": "енисей",
+          "name": "ЕНИСЕЙ",
+          "description": null,
+          "label": null,
+          "image": null,
+          "display": "default",
+          "type": "single",
+          "enable_detail": true,
+          "tvg_id": "enisey-region",
+          "tvg_logo": "https://i.imgur.com/GTXkAUu.png",
+          "sources": [
+            {
+              "id": "енисей-src-1",
+              "name": "Source 1",
+              "image": null,
+              "contents": [
+                {
+                  "id": "енисей-content-1",
+                  "name": "Content 1",
+                  "image": null,
+                  "streams": [
+                    {
+                      "id": "енисей-stream-1",
+                      "name": "Main",
+                      "image": null,
+                      "stream_links": [
+                        {
+                          "id": "енисей-s1",
+                          "name": "Server 1",
+                          "url": "http://tshift-1.telecoma.tv/enisei/tracks-v1a1/mono.m3u8",
+                          "type": "hls",
+                          "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        },
+                        {
+                          "id": "енисей-s2",
+                          "name": "Server 2",
+                          "url": "http://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8",
+                          "type": "hls",
+                          "default": false,
                           "enableP2P": false,
                           "subtitles": null,
                           "remote_data": null,
@@ -18094,54 +18418,6 @@
                           "id": "отс-s1",
                           "name": "Server 1",
                           "url": "http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_OTC_ap1f55f482a2df2bede07c661806c4eb/hls/1920x1080@4504/playlist.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "первый-псковский",
-          "name": "ПЕРВЫЙ ПСКОВСКИЙ",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "pervy-pskovsky",
-          "tvg_logo": "https://i.imgur.com/1gciFqi.png",
-          "sources": [
-            {
-              "id": "первый-псковский-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "первый-псковский-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "первый-псковский-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "первый-псковский-s1",
-                          "name": "Server 1",
-                          "url": "http://live-3.otcnet.ru/pskov/tracks-v1a1/mono.m3u8",
                           "type": "hls",
                           "default": true,
                           "enableP2P": false,
@@ -20244,54 +20520,6 @@
       "enable_detail": true,
       "channels": [
         {
-          "id": "leomax-24",
-          "name": "LEOMAX 24",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "shop24",
-          "tvg_logo": "https://i.imgur.com/qU9ohQu.png",
-          "sources": [
-            {
-              "id": "leomax-24-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "leomax-24-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "leomax-24-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "leomax-24-s1",
-                          "name": "Server 1",
-                          "url": "http://tvshops.bonus-tv.ru:80/cdn/shop24/tracks-v1a1/mono.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
           "id": "shopping-live",
           "name": "SHOPPING LIVE",
           "description": null,
@@ -21332,6 +21560,54 @@
           ]
         },
         {
+          "id": "музтв",
+          "name": "МУЗТВ",
+          "description": null,
+          "label": null,
+          "image": null,
+          "display": "default",
+          "type": "single",
+          "enable_detail": true,
+          "tvg_id": "muztv",
+          "tvg_logo": "https://i.imgur.com/BtqrHmz.png",
+          "sources": [
+            {
+              "id": "музтв-src-1",
+              "name": "Source 1",
+              "image": null,
+              "contents": [
+                {
+                  "id": "музтв-content-1",
+                  "name": "Content 1",
+                  "image": null,
+                  "streams": [
+                    {
+                      "id": "музтв-stream-1",
+                      "name": "Main",
+                      "image": null,
+                      "stream_links": [
+                        {
+                          "id": "музтв-s1",
+                          "name": "Server 1",
+                          "url": "https://flussonic.mkpnet.ru/tv-4a4cb3e0aac082c9/video.m3u8",
+                          "type": "hls",
+                          "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "remote_data": null
+            }
+          ]
+        },
+        {
           "id": "музыка-первого",
           "name": "МУЗЫКА ПЕРВОГО",
           "description": null,
@@ -21533,54 +21809,6 @@
       "grid_number": 18,
       "enable_detail": true,
       "channels": [
-        {
-          "id": "hà-nội-hôm-nay",
-          "name": "HÀ NỘI HÔM NAY",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "",
-          "tvg_logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/Logo%20kh%C3%A1c/H%C3%A0%20N%E1%BB%99i%20h%C3%B4m%20nay%204K%20%E2%80%A2%20Qu%E1%BB%91c%20kh%C3%A1nh.png",
-          "sources": [
-            {
-              "id": "hà-nội-hôm-nay-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "hà-nội-hôm-nay-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "hà-nội-hôm-nay-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "hà-nội-hôm-nay-s1",
-                          "name": "Server 1",
-                          "url": "https://HaNoiIPTV.short.gy/Ha_Noi_hom_nay_4K",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
         {
           "id": "hà-nội-hôm-nay-ban-ngày",
           "name": "HÀ NỘI HÔM NAY BAN NGÀY",
@@ -21934,6 +22162,54 @@
                           "id": "8-канал-international-s1",
                           "name": "Server 1",
                           "url": "http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8",
+                          "type": "hls",
+                          "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "remote_data": null
+            }
+          ]
+        },
+        {
+          "id": "тв3",
+          "name": "ТВ3",
+          "description": null,
+          "label": null,
+          "image": null,
+          "display": "default",
+          "type": "single",
+          "enable_detail": true,
+          "tvg_id": "tv3-ru",
+          "tvg_logo": "https://i.imgur.com/JLAvq8O.png",
+          "sources": [
+            {
+              "id": "тв3-src-1",
+              "name": "Source 1",
+              "image": null,
+              "contents": [
+                {
+                  "id": "тв3-content-1",
+                  "name": "Content 1",
+                  "image": null,
+                  "streams": [
+                    {
+                      "id": "тв3-stream-1",
+                      "name": "Main",
+                      "image": null,
+                      "stream_links": [
+                        {
+                          "id": "тв3-s1",
+                          "name": "Server 1",
+                          "url": "https://flussonic.mkpnet.ru/tv-b9ddf7deb3d25757/video.m3u8",
                           "type": "hls",
                           "default": true,
                           "enableP2P": false,
@@ -22384,66 +22660,6 @@
           ]
         },
         {
-          "id": "новое-телевидение",
-          "name": "НОВОЕ ТЕЛЕВИДЕНИЕ",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "novoe-televidenie",
-          "tvg_logo": "https://i.imgur.com/mmKWrWs.png",
-          "sources": [
-            {
-              "id": "новое-телевидение-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "новое-телевидение-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "новое-телевидение-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "новое-телевидение-s1",
-                          "name": "Server 1",
-                          "url": "https://live.zhanafm.kz:8181/memfs/fd715789-382f-4ec6-b4ba-d8e2fde59c7b.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        },
-                        {
-                          "id": "новое-телевидение-s2",
-                          "name": "Server 2",
-                          "url": "http://serv25.vintera.tv:8081/novoetv/nov_tv/playlist.m3u8",
-                          "type": "hls",
-                          "default": false,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
           "id": "нтв-стиль",
           "name": "НТВ СТИЛЬ",
           "description": null,
@@ -22822,6 +23038,54 @@
                           "id": "теледом-тв-s1",
                           "name": "Server 1",
                           "url": "http://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8",
+                          "type": "hls",
+                          "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "remote_data": null
+            }
+          ]
+        },
+        {
+          "id": "телеканал-ю",
+          "name": "ТЕЛЕКАНАЛ Ю",
+          "description": null,
+          "label": null,
+          "image": null,
+          "display": "default",
+          "type": "single",
+          "enable_detail": true,
+          "tvg_id": "",
+          "tvg_logo": "https://i.imgur.com/KDZvt0Q.png",
+          "sources": [
+            {
+              "id": "телеканал-ю-src-1",
+              "name": "Source 1",
+              "image": null,
+              "contents": [
+                {
+                  "id": "телеканал-ю-content-1",
+                  "name": "Content 1",
+                  "image": null,
+                  "streams": [
+                    {
+                      "id": "телеканал-ю-stream-1",
+                      "name": "Main",
+                      "image": null,
+                      "stream_links": [
+                        {
+                          "id": "телеканал-ю-s1",
+                          "name": "Server 1",
+                          "url": "http://api.dommir.top/ch/Yu_pl_0_RU/playlist.m3u8",
                           "type": "hls",
                           "default": true,
                           "enableP2P": false,
@@ -24514,6 +24778,54 @@
           ]
         },
         {
+          "id": "радио-европа-плюс",
+          "name": "РАДИО ЕВРОПА ПЛЮС",
+          "description": null,
+          "label": null,
+          "image": null,
+          "display": "default",
+          "type": "single",
+          "enable_detail": true,
+          "tvg_id": "",
+          "tvg_logo": "https://i.imgur.com/0E4jjSG.png",
+          "sources": [
+            {
+              "id": "радио-европа-плюс-src-1",
+              "name": "Source 1",
+              "image": null,
+              "contents": [
+                {
+                  "id": "радио-европа-плюс-content-1",
+                  "name": "Content 1",
+                  "image": null,
+                  "streams": [
+                    {
+                      "id": "радио-европа-плюс-stream-1",
+                      "name": "Main",
+                      "image": null,
+                      "stream_links": [
+                        {
+                          "id": "радио-европа-плюс-s1",
+                          "name": "Server 1",
+                          "url": "http://ep128.hostingradio.ru:8030/ep128",
+                          "type": "hls",
+                          "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "remote_data": null
+            }
+          ]
+        },
+        {
           "id": "радио-россии",
           "name": "РАДИО РОССИИ",
           "description": null,
@@ -24544,6 +24856,54 @@
                           "id": "радио-россии-s1",
                           "name": "Server 1",
                           "url": "http://live-gtrk.smotrim.ru/vgtrk/abakan/radio_russia/index.m3u8",
+                          "type": "hls",
+                          "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "remote_data": null
+            }
+          ]
+        },
+        {
+          "id": "радио-сибирь",
+          "name": "РАДИО СИБИРЬ",
+          "description": null,
+          "label": null,
+          "image": null,
+          "display": "default",
+          "type": "single",
+          "enable_detail": true,
+          "tvg_id": "no_epg",
+          "tvg_logo": "https://i.postimg.cc/9fNDqbP3/New-logo.png",
+          "sources": [
+            {
+              "id": "радио-сибирь-src-1",
+              "name": "Source 1",
+              "image": null,
+              "contents": [
+                {
+                  "id": "радио-сибирь-content-1",
+                  "name": "Content 1",
+                  "image": null,
+                  "streams": [
+                    {
+                      "id": "радио-сибирь-stream-1",
+                      "name": "Main",
+                      "image": null,
+                      "stream_links": [
+                        {
+                          "id": "радио-сибирь-s1",
+                          "name": "Server 1",
+                          "url": "http://stream.radiosibir.ru:8090/om2",
                           "type": "hls",
                           "default": true,
                           "enableP2P": false,
@@ -25792,66 +26152,6 @@
       "enable_detail": true,
       "channels": [
         {
-          "id": "balapan",
-          "name": "BALAPAN",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "balapan",
-          "tvg_logo": "https://i.imgur.com/2o5T0gi.png",
-          "sources": [
-            {
-              "id": "balapan-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "balapan-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "balapan-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "balapan-s1",
-                          "name": "Server 1",
-                          "url": "http://live-3.otcnet.ru/Balapan/tracks-v1a1/mono.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        },
-                        {
-                          "id": "balapan-s2",
-                          "name": "Server 2",
-                          "url": "https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8",
-                          "type": "hls",
-                          "default": false,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
           "id": "da-vinci",
           "name": "DA VINCI",
           "description": null,
@@ -25860,7 +26160,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "da-vinci",
+          "tvg_id": "Da Vinci",
           "tvg_logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/Da%20Vinci%20HD.png",
           "sources": [
             {
@@ -27207,6 +27507,18 @@
                           "remote_data": null,
                           "request_headers": null,
                           "comments": null
+                        },
+                        {
+                          "id": "мир-24-s2",
+                          "name": "Server 2",
+                          "url": "http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8",
+                          "type": "hls",
+                          "default": false,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
                         }
                       ]
                     }
@@ -27682,7 +27994,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "cctv-ru",
+          "tvg_id": "",
           "tvg_logo": "https://i.imgur.com/L2yv24j.png",
           "sources": [
             {
@@ -27706,18 +28018,6 @@
                           "url": "https://dash.antik.sk/live/test_cgtn_rus_tizen/playlist.m3u8",
                           "type": "hls",
                           "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        },
-                        {
-                          "id": "cgtn-русский-s2",
-                          "name": "Server 2",
-                          "url": "https://0472.org/hls/cgtne.m3u8",
-                          "type": "hls",
-                          "default": false,
                           "enableP2P": false,
                           "subtitles": null,
                           "remote_data": null,
@@ -28171,7 +28471,7 @@
                         {
                           "id": "russia-today-s2",
                           "name": "Server 2",
-                          "url": "https://rt-glb.rttv.com/dvr/rtnews/playlist.m3u8",
+                          "url": "http://rt-glb.rttv.com/live/rtnews/playlist_1600Kb.m3u8",
                           "type": "hls",
                           "default": false,
                           "enableP2P": false,
@@ -28183,7 +28483,7 @@
                         {
                           "id": "russia-today-s3",
                           "name": "Server 3",
-                          "url": "http://rt-glb.rttv.com/live/rtnews/playlist_1600Kb.m3u8",
+                          "url": "https://rt-glb.rttv.com/dvr/rtnews/playlist.m3u8",
                           "type": "hls",
                           "default": false,
                           "enableP2P": false,
@@ -28376,6 +28676,54 @@
                           "id": "top-news-s1",
                           "name": "Server 1",
                           "url": "https://live.topnews.co.th/hls/topnews_a_720.m3u8",
+                          "type": "hls",
+                          "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "remote_data": null
+            }
+          ]
+        },
+        {
+          "id": "wion",
+          "name": "WION",
+          "description": null,
+          "label": null,
+          "image": null,
+          "display": "default",
+          "type": "single",
+          "enable_detail": true,
+          "tvg_id": "",
+          "tvg_logo": "https://i.imgur.com/Wc5Z3iS.png",
+          "sources": [
+            {
+              "id": "wion-src-1",
+              "name": "Source 1",
+              "image": null,
+              "contents": [
+                {
+                  "id": "wion-content-1",
+                  "name": "Content 1",
+                  "image": null,
+                  "streams": [
+                    {
+                      "id": "wion-stream-1",
+                      "name": "Main",
+                      "image": null,
+                      "stream_links": [
+                        {
+                          "id": "wion-s1",
+                          "name": "Server 1",
+                          "url": "https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8",
                           "type": "hls",
                           "default": true,
                           "enableP2P": false,
@@ -28783,9 +29131,21 @@
                         {
                           "id": "рбк-s1",
                           "name": "Server 1",
-                          "url": "http://online.video.rbc.ru/online/rbctvhd_1080p/index.m3u8",
+                          "url": "http://online-video.rbc.ru/online/rbctvhd.m3u8",
                           "type": "hls",
                           "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        },
+                        {
+                          "id": "рбк-s2",
+                          "name": "Server 2",
+                          "url": "http://online.video.rbc.ru/online/rbctvhd_1080p/index.m3u8",
+                          "type": "hls",
+                          "default": false,
                           "enableP2P": false,
                           "subtitles": null,
                           "remote_data": null,
@@ -29528,7 +29888,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "hgtv",
+          "tvg_id": "HGTV",
           "tvg_logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/HGTV%20HD.png",
           "sources": [
             {
@@ -29561,7 +29921,7 @@
                         {
                           "id": "hgtv-s2",
                           "name": "Server 2",
-                          "url": "https://freem3u.xyz/api/live/play.mpd?vid=99",
+                          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=99",
                           "type": "hls",
                           "default": false,
                           "enableP2P": false,
@@ -29573,7 +29933,7 @@
                         {
                           "id": "hgtv-s3",
                           "name": "Server 3",
-                          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=99",
+                          "url": "https://freem3u.xyz/api/live/play.mpd?vid=99",
                           "type": "hls",
                           "default": false,
                           "enableP2P": false,
@@ -29670,6 +30030,54 @@
                           "id": "outdoor-channel-s1",
                           "name": "Server 1",
                           "url": "https://HaNoiIPTV.short.gy/HaNoiIPTV-Outdoor_Channel_HD",
+                          "type": "hls",
+                          "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "remote_data": null
+            }
+          ]
+        },
+        {
+          "id": "seatv",
+          "name": "SEATV",
+          "description": null,
+          "label": null,
+          "image": null,
+          "display": "default",
+          "type": "single",
+          "enable_detail": true,
+          "tvg_id": "",
+          "tvg_logo": "https://i.imgur.com/oZPorvg.png",
+          "sources": [
+            {
+              "id": "seatv-src-1",
+              "name": "Source 1",
+              "image": null,
+              "contents": [
+                {
+                  "id": "seatv-content-1",
+                  "name": "Content 1",
+                  "image": null,
+                  "streams": [
+                    {
+                      "id": "seatv-stream-1",
+                      "name": "Main",
+                      "image": null,
+                      "stream_links": [
+                        {
+                          "id": "seatv-s1",
+                          "name": "Server 1",
+                          "url": "https://seatv.netlinkbroadcaster.com/hls/test.m3u8",
                           "type": "hls",
                           "default": true,
                           "enableP2P": false,
@@ -31026,6 +31434,54 @@
           ]
         },
         {
+          "id": "vov4-tây-nguyên",
+          "name": "VOV4 TÂY NGUYÊN",
+          "description": null,
+          "label": null,
+          "image": null,
+          "display": "default",
+          "type": "single",
+          "enable_detail": true,
+          "tvg_id": "",
+          "tvg_logo": "https://i.imgur.com/nINUY5w.png",
+          "sources": [
+            {
+              "id": "vov4-tây-nguyên-src-1",
+              "name": "Source 1",
+              "image": null,
+              "contents": [
+                {
+                  "id": "vov4-tây-nguyên-content-1",
+                  "name": "Content 1",
+                  "image": null,
+                  "streams": [
+                    {
+                      "id": "vov4-tây-nguyên-stream-1",
+                      "name": "Main",
+                      "image": null,
+                      "stream_links": [
+                        {
+                          "id": "vov4-tây-nguyên-s1",
+                          "name": "Server 1",
+                          "url": "https://str.vov.gov.vn/vovlive/vov4.TayNguyen.sdp_aac/playlist.m3u8",
+                          "type": "hls",
+                          "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "remote_data": null
+            }
+          ]
+        },
+        {
           "id": "vov4-đồng-bằng-sông-cửu-long",
           "name": "VOV4 ĐỒNG BẰNG SÔNG CỬU LONG",
           "description": null,
@@ -31672,54 +32128,6 @@
           ]
         },
         {
-          "id": "fm-965-vov6",
-          "name": "FM 965 VOV6",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "",
-          "tvg_logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/Danh%20s%C3%A1ch%20k%C3%AAnh/Kh%C3%A1c/Ph%C3%A1t%20thanh/VOV6.png",
-          "sources": [
-            {
-              "id": "fm-965-vov6-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "fm-965-vov6-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "fm-965-vov6-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "fm-965-vov6-s1",
-                          "name": "Server 1",
-                          "url": "https://HaNoiIPTV.short.gy/HaNoiIPTV-VOV6",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
           "id": "fm-1022-thp-giao-thông",
           "name": "FM 1022 THP GIAO THÔNG",
           "description": null,
@@ -32085,6 +32493,18 @@
                         {
                           "id": "sctv9-s2",
                           "name": "Server 2",
+                          "url": "https://livevlisctcdnw.seenow.vn/mean/SCTV9/manifest.mpd",
+                          "type": "hls",
+                          "default": false,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        },
+                        {
+                          "id": "sctv9-s3",
+                          "name": "Server 3",
                           "url": "https://hoiquan.dpdns.org/VTVGo/?sctv9",
                           "type": "hls",
                           "default": false,
@@ -32704,6 +33124,54 @@
           ]
         },
         {
+          "id": "tvk2",
+          "name": "TVK2",
+          "description": null,
+          "label": null,
+          "image": null,
+          "display": "default",
+          "type": "single",
+          "enable_detail": true,
+          "tvg_id": "",
+          "tvg_logo": "https://i.imgur.com/L36ptO2.png",
+          "sources": [
+            {
+              "id": "tvk2-src-1",
+              "name": "Source 1",
+              "image": null,
+              "contents": [
+                {
+                  "id": "tvk2-content-1",
+                  "name": "Content 1",
+                  "image": null,
+                  "streams": [
+                    {
+                      "id": "tvk2-stream-1",
+                      "name": "Main",
+                      "image": null,
+                      "stream_links": [
+                        {
+                          "id": "tvk2-s1",
+                          "name": "Server 1",
+                          "url": "https://live.kh.malimarcdn.com/live/tvk2.stream/playlist.m3u8",
+                          "type": "hls",
+                          "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "remote_data": null
+            }
+          ]
+        },
+        {
           "id": "đn1-th-đồng-nai-1",
           "name": "ĐN1 TH ĐỒNG NAI 1",
           "description": null,
@@ -33100,54 +33568,6 @@
           ]
         },
         {
-          "id": "boonniyom",
-          "name": "BOONNIYOM",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "",
-          "tvg_logo": "https://i.imgur.com/KvdFCD5.png",
-          "sources": [
-            {
-              "id": "boonniyom-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "boonniyom-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "boonniyom-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "boonniyom-s1",
-                          "name": "Server 1",
-                          "url": "https://live.x2.co.th/live/bntv.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
           "id": "btv-th-bắc-ninh",
           "name": "BTV TH BẮC NINH",
           "description": null,
@@ -33448,8 +33868,8 @@
           ]
         },
         {
-          "id": "ewtn",
-          "name": "EWTN",
+          "id": "ewtn-asiapacific",
+          "name": "EWTN ASIAPACIFIC",
           "description": null,
           "label": null,
           "image": null,
@@ -33457,27 +33877,27 @@
           "type": "single",
           "enable_detail": true,
           "tvg_id": "",
-          "tvg_logo": "https://i.imgur.com/sua70RO.png",
+          "tvg_logo": "https://i.imgur.com/KvpMbkd.png",
           "sources": [
             {
-              "id": "ewtn-src-1",
+              "id": "ewtn-asiapacific-src-1",
               "name": "Source 1",
               "image": null,
               "contents": [
                 {
-                  "id": "ewtn-content-1",
+                  "id": "ewtn-asiapacific-content-1",
                   "name": "Content 1",
                   "image": null,
                   "streams": [
                     {
-                      "id": "ewtn-stream-1",
+                      "id": "ewtn-asiapacific-stream-1",
                       "name": "Main",
                       "image": null,
                       "stream_links": [
                         {
-                          "id": "ewtn-s1",
+                          "id": "ewtn-asiapacific-s1",
                           "name": "Server 1",
-                          "url": "https://cdn3.wowza.com/1/ZVBYYXFLLzE0c3NC/Qk1FMURC/hls/live/playlist.m3u8",
+                          "url": "https://cdn3.wowza.com/1/QmVNUVhTNTZSS3Uz/YWQ0aHpi/hls/live/playlist.m3u8",
                           "type": "hls",
                           "default": true,
                           "enableP2P": false,
@@ -33708,7 +34128,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "love-nature-4k",
+          "tvg_id": "Love Nature 4K",
           "tvg_logo": "https://i.imgur.com/Cj5a1JF.png",
           "sources": [
             {
@@ -33924,18 +34344,6 @@
                           "url": "https://HaNoiIPTV.short.gy/HaNoiIPTV-NTV-Truyen_hinh_Nghe_An_HD",
                           "type": "hls",
                           "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        },
-                        {
-                          "id": "natv-th-nghệ-an-s2",
-                          "name": "Server 2",
-                          "url": "https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/playlist.m3u8",
-                          "type": "hls",
-                          "default": false,
                           "enableP2P": false,
                           "subtitles": null,
                           "remote_data": null,
@@ -34788,6 +35196,66 @@
                           "url": "https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8",
                           "type": "hls",
                           "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "remote_data": null
+            }
+          ]
+        },
+        {
+          "id": "vov-giao-thông-hà-nội",
+          "name": "VOV GIAO THÔNG HÀ NỘI",
+          "description": null,
+          "label": null,
+          "image": null,
+          "display": "default",
+          "type": "single",
+          "enable_detail": true,
+          "tvg_id": "",
+          "tvg_logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/Danh%20s%C3%A1ch%20k%C3%AAnh/Kh%C3%A1c/Ph%C3%A1t%20thanh/VOV%20Giao%20th%C3%B4ng.png",
+          "sources": [
+            {
+              "id": "vov-giao-thông-hà-nội-src-1",
+              "name": "Source 1",
+              "image": null,
+              "contents": [
+                {
+                  "id": "vov-giao-thông-hà-nội-content-1",
+                  "name": "Content 1",
+                  "image": null,
+                  "streams": [
+                    {
+                      "id": "vov-giao-thông-hà-nội-stream-1",
+                      "name": "Main",
+                      "image": null,
+                      "stream_links": [
+                        {
+                          "id": "vov-giao-thông-hà-nội-s1",
+                          "name": "Server 1",
+                          "url": "https://HaNoiIPTV.short.gy/HaNoiIPTV-VOV_Giao_thong_Ha_Noi",
+                          "type": "hls",
+                          "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        },
+                        {
+                          "id": "vov-giao-thông-hà-nội-s2",
+                          "name": "Server 2",
+                          "url": "https://audio-lss.vov.vn/live/giao_thong_ha_noi.m3u8",
+                          "type": "hls",
+                          "default": false,
                           "enableP2P": false,
                           "subtitles": null,
                           "remote_data": null,
@@ -35770,6 +36238,54 @@
                           "id": "радость-моя-s1",
                           "name": "Server 1",
                           "url": "http://radm.mediacdn.ru/cdn/radost/playlist.m3u8",
+                          "type": "hls",
+                          "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "remote_data": null
+            }
+          ]
+        },
+        {
+          "id": "россия-культура",
+          "name": "РОССИЯ КУЛЬТУРА",
+          "description": null,
+          "label": null,
+          "image": null,
+          "display": "default",
+          "type": "single",
+          "enable_detail": true,
+          "tvg_id": "kultura",
+          "tvg_logo": "https://i.imgur.com/S12gaLc.png",
+          "sources": [
+            {
+              "id": "россия-культура-src-1",
+              "name": "Source 1",
+              "image": null,
+              "contents": [
+                {
+                  "id": "россия-культура-content-1",
+                  "name": "Content 1",
+                  "image": null,
+                  "streams": [
+                    {
+                      "id": "россия-культура-stream-1",
+                      "name": "Main",
+                      "image": null,
+                      "stream_links": [
+                        {
+                          "id": "россия-культура-s1",
+                          "name": "Server 1",
+                          "url": "http://live.smotrim.ru/vgtrk/4/kultura-hd/track_105_e50aac4b/chunklist.m3u8",
                           "type": "hls",
                           "default": true,
                           "enableP2P": false,
@@ -38540,114 +39056,6 @@
           ]
         },
         {
-          "id": "vov4-tây-nguyên",
-          "name": "VOV4 TÂY NGUYÊN",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "",
-          "tvg_logo": "https://adminmedia.kythuatvov.vn/uploads/images/channels/659b09371df0b442c6efa4b78e6c27b1.png",
-          "sources": [
-            {
-              "id": "vov4-tây-nguyên-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "vov4-tây-nguyên-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "vov4-tây-nguyên-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "vov4-tây-nguyên-s1",
-                          "name": "Server 1",
-                          "url": "https://str.vov.gov.vn/vovlive/vov4.TayNguyen.sdp_aac/chunklist_w762538826.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        },
-                        {
-                          "id": "vov4-tây-nguyên-s2",
-                          "name": "Server 2",
-                          "url": "https://str.vov.gov.vn/vovlive/vov4.TayNguyen.sdp_aac/playlist.m3u8",
-                          "type": "hls",
-                          "default": false,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "vov5",
-          "name": "VOV5",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "",
-          "tvg_logo": "https://adminmedia.kythuatvov.vn/uploads/images/channels/6eee74c6cd7a6f676e693494a267b930.png",
-          "sources": [
-            {
-              "id": "vov5-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "vov5-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "vov5-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "vov5-s1",
-                          "name": "Server 1",
-                          "url": "https://str.vov.gov.vn/vovlive/vov5.sdp_aac/playlist.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
           "id": "bắc-ninh",
           "name": "BẮC NINH",
           "description": null,
@@ -39349,7 +39757,7 @@
                         {
                           "id": "sơn-la-s2",
                           "name": "Server 2",
-                          "url": "https://tv.locket.top/tv360.m3u8?id=sonla",
+                          "url": "https://live.mediatech.vn/live/28595222e707a364251b8724717894baa46/playlist.m3u8",
                           "type": "hls",
                           "default": false,
                           "enableP2P": false,
@@ -39361,7 +39769,7 @@
                         {
                           "id": "sơn-la-s3",
                           "name": "Server 3",
-                          "url": "https://live.mediatech.vn/live/28595222e707a364251b8724717894baa46/playlist.m3u8",
+                          "url": "https://tv.locket.top/tv360.m3u8?id=sonla",
                           "type": "hls",
                           "default": false,
                           "enableP2P": false,
@@ -39493,129 +39901,21 @@
                         {
                           "id": "tây-ninh-s2",
                           "name": "Server 2",
+                          "url": "https://live.mediatech.vn/live/2851dc2c9af68834814a89e61db0faee561/playlist.m3u8",
+                          "type": "hls",
+                          "default": false,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        },
+                        {
+                          "id": "tây-ninh-s3",
+                          "name": "Server 3",
                           "url": "https://tv.locket.top/tv360.m3u8?id=tayninh",
                           "type": "hls",
                           "default": false,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "vov-giao-thông-hà-nội",
-          "name": "VOV GIAO THÔNG HÀ NỘI",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "",
-          "tvg_logo": "https://foxxradio.com/upload/vi/1671787624.png.webp",
-          "sources": [
-            {
-              "id": "vov-giao-thông-hà-nội-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "vov-giao-thông-hà-nội-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "vov-giao-thông-hà-nội-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "vov-giao-thông-hà-nội-s1",
-                          "name": "Server 1",
-                          "url": "https://str.vov.gov.vn/vovlive/vovGTHN.sdp_aac/chunklist_w601606653.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        },
-                        {
-                          "id": "vov-giao-thông-hà-nội-s2",
-                          "name": "Server 2",
-                          "url": "https://HaNoiIPTV.short.gy/HaNoiIPTV-VOV_Giao_thong_Ha_Noi",
-                          "type": "hls",
-                          "default": false,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        },
-                        {
-                          "id": "vov-giao-thông-hà-nội-s3",
-                          "name": "Server 3",
-                          "url": "https://audio-lss.vov.vn/live/giao_thong_ha_noi.m3u8",
-                          "type": "hls",
-                          "default": false,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "vov-giao-thông-hồ-chí-minh",
-          "name": "VOV GIAO THÔNG HỒ CHÍ MINH",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "",
-          "tvg_logo": "https://foxxradio.com/upload/vi/1671787823.png.webp",
-          "sources": [
-            {
-              "id": "vov-giao-thông-hồ-chí-minh-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "vov-giao-thông-hồ-chí-minh-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "vov-giao-thông-hồ-chí-minh-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "vov-giao-thông-hồ-chí-minh-s1",
-                          "name": "Server 1",
-                          "url": "https://str.vov.gov.vn/vovlive/vovGTHCM.sdp_aac/chunklist_w1213978008.m3u8",
-                          "type": "hls",
-                          "default": true,
                           "enableP2P": false,
                           "subtitles": null,
                           "remote_data": null,
@@ -48292,7 +48592,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "TV6",
+          "tvg_id": "sct-xxx",
           "tvg_logo": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/sctv6.png",
           "sources": [
             {
@@ -48597,6 +48897,18 @@
                           "remote_data": null,
                           "request_headers": null,
                           "comments": null
+                        },
+                        {
+                          "id": "sctv15-s3",
+                          "name": "Server 3",
+                          "url": "https://livevlisctcdnw.seenow.vn/mean/SCTV15HD/manifest.mpd",
+                          "type": "hls",
+                          "default": false,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
                         }
                       ]
                     }
@@ -48698,6 +49010,18 @@
                           "id": "sctv17-s2",
                           "name": "Server 2",
                           "url": "https://HaNoiIPTV.short.gy/HaNoiIPTV-SCTV17_HD_du_phong",
+                          "type": "hls",
+                          "default": false,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        },
+                        {
+                          "id": "sctv17-s3",
+                          "name": "Server 3",
+                          "url": "https://livevlisctcdnw.seenow.vn/mean/SCTV17/manifest.mpd",
                           "type": "hls",
                           "default": false,
                           "enableP2P": false,
@@ -53198,7 +53522,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "one-il",
+          "tvg_id": "ONE",
           "tvg_logo": "",
           "sources": [
             {
@@ -53632,54 +53956,6 @@
       "enable_detail": true,
       "channels": [
         {
-          "id": "vĩnh-long-5",
-          "name": "VĨNH LONG 5",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "",
-          "tvg_logo": "http://static3.thvli.vn/assets/thumbnail/2025/08/28/gb1vfh5n_buttonchanels_thvl_2025_sua-1.png",
-          "sources": [
-            {
-              "id": "vĩnh-long-5-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "vĩnh-long-5-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "vĩnh-long-5-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "vĩnh-long-5-s1",
-                          "name": "Server 1",
-                          "url": "https://dethich.pw/thvl5/index.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
           "id": "htvc-ca-nhạc",
           "name": "HTVC CA NHẠC",
           "description": null,
@@ -53710,6 +53986,114 @@
                           "id": "htvc-ca-nhạc-s1",
                           "name": "Server 1",
                           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=14",
+                          "type": "hls",
+                          "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "remote_data": null
+            }
+          ]
+        },
+        {
+          "id": "nghệ-an",
+          "name": "NGHỆ AN",
+          "description": null,
+          "label": null,
+          "image": null,
+          "display": "default",
+          "type": "single",
+          "enable_detail": true,
+          "tvg_id": "",
+          "tvg_logo": "https://i.imgur.com/FLvFSLS.png",
+          "sources": [
+            {
+              "id": "nghệ-an-src-1",
+              "name": "Source 1",
+              "image": null,
+              "contents": [
+                {
+                  "id": "nghệ-an-content-1",
+                  "name": "Content 1",
+                  "image": null,
+                  "streams": [
+                    {
+                      "id": "nghệ-an-stream-1",
+                      "name": "Main",
+                      "image": null,
+                      "stream_links": [
+                        {
+                          "id": "nghệ-an-s1",
+                          "name": "Server 1",
+                          "url": "https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/playlist.m3u8",
+                          "type": "hls",
+                          "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        },
+                        {
+                          "id": "nghệ-an-s2",
+                          "name": "Server 2",
+                          "url": "https://tv.locket.top/tv360.m3u8?id=nghean",
+                          "type": "hls",
+                          "default": false,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "remote_data": null
+            }
+          ]
+        },
+        {
+          "id": "phú-thọ",
+          "name": "PHÚ THỌ",
+          "description": null,
+          "label": null,
+          "image": null,
+          "display": "default",
+          "type": "single",
+          "enable_detail": true,
+          "tvg_id": "",
+          "tvg_logo": "https://i.imgur.com/LXuRwJY.png",
+          "sources": [
+            {
+              "id": "phú-thọ-src-1",
+              "name": "Source 1",
+              "image": null,
+              "contents": [
+                {
+                  "id": "phú-thọ-content-1",
+                  "name": "Content 1",
+                  "image": null,
+                  "streams": [
+                    {
+                      "id": "phú-thọ-stream-1",
+                      "name": "Main",
+                      "image": null,
+                      "stream_links": [
+                        {
+                          "id": "phú-thọ-s1",
+                          "name": "Server 1",
+                          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=77",
                           "type": "hls",
                           "default": true,
                           "enableP2P": false,
@@ -53768,54 +54152,6 @@
                           "id": "ctv8-s1",
                           "name": "Server 1",
                           "url": "http://dodge.eu5.org/Get?id=14",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "tvk-2",
-          "name": "TVK 2",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "",
-          "tvg_logo": "https://i.imgur.com/FYqvxUM.png",
-          "sources": [
-            {
-              "id": "tvk-2-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "tvk-2-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "tvk-2-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "tvk-2-s1",
-                          "name": "Server 1",
-                          "url": "https://live.kh.malimarcdn.com/live/tvk2.stream/playlist.m3u8",
                           "type": "hls",
                           "default": true,
                           "enableP2P": false,
@@ -53960,54 +54296,6 @@
                           "id": "pnn-s1",
                           "name": "Server 1",
                           "url": "http://dodge.eu5.org/Get?id=8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "seatv",
-          "name": "SEATV",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "",
-          "tvg_logo": "https://i.imgur.com/oZPorvg.png",
-          "sources": [
-            {
-              "id": "seatv-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "seatv-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "seatv-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "seatv-s1",
-                          "name": "Server 1",
-                          "url": "https://seatv.netlinkbroadcaster.com/hls/test.m3u8",
                           "type": "hls",
                           "default": true,
                           "enableP2P": false,
@@ -54318,7 +54606,7 @@
           "display": "default",
           "type": "single",
           "enable_detail": true,
-          "tvg_id": "cctv4",
+          "tvg_id": "CCTV4",
           "tvg_logo": "https://static.wikia.nocookie.net/logos/images/d/da/CCTV4.png/revision/latest?cb=20230520135601&path-prefix=vi",
           "sources": [
             {
@@ -56081,6 +56369,66 @@
                           "remote_data": null,
                           "request_headers": null,
                           "comments": null
+                        },
+                        {
+                          "id": "ebs-kids-s2",
+                          "name": "Server 2",
+                          "url": "https://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8",
+                          "type": "hls",
+                          "default": false,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "remote_data": null
+            }
+          ]
+        },
+        {
+          "id": "jtv-sbs",
+          "name": "JTV SBS",
+          "description": null,
+          "label": null,
+          "image": null,
+          "display": "default",
+          "type": "single",
+          "enable_detail": true,
+          "tvg_id": "",
+          "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Jtv_logo.svg/250px-Jtv_logo.svg.png?_=20220328012951",
+          "sources": [
+            {
+              "id": "jtv-sbs-src-1",
+              "name": "Source 1",
+              "image": null,
+              "contents": [
+                {
+                  "id": "jtv-sbs-content-1",
+                  "name": "Content 1",
+                  "image": null,
+                  "streams": [
+                    {
+                      "id": "jtv-sbs-stream-1",
+                      "name": "Main",
+                      "image": null,
+                      "stream_links": [
+                        {
+                          "id": "jtv-sbs-s1",
+                          "name": "Server 1",
+                          "url": "http://61.85.197.53:1935/jtv_live/myStream/chunklist_w1542137203.m3u8",
+                          "type": "hls",
+                          "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
                         }
                       ]
                     }
@@ -56236,8 +56584,8 @@
           ]
         },
         {
-          "id": "mbc-daegu",
-          "name": "MBC DAEGU",
+          "id": "mbc-jeju",
+          "name": "MBC JEJU",
           "description": null,
           "label": null,
           "image": null,
@@ -56245,27 +56593,27 @@
           "type": "single",
           "enable_detail": true,
           "tvg_id": "",
-          "tvg_logo": "https://imgs.jobkorea.co.kr/img1/_whitebg/200X80/Co_Logo/Logo/2018/8/3/2r1wp00cPs_aWuzporsudz4s2os0ipMuSr_mvdfgo2ps.jpg?v=202607081751&hash=r&serviceCode=CL",
+          "tvg_logo": "https://jejumbc.com/main/images/news/jj1.jpg",
           "sources": [
             {
-              "id": "mbc-daegu-src-1",
+              "id": "mbc-jeju-src-1",
               "name": "Source 1",
               "image": null,
               "contents": [
                 {
-                  "id": "mbc-daegu-content-1",
+                  "id": "mbc-jeju-content-1",
                   "name": "Content 1",
                   "image": null,
                   "streams": [
                     {
-                      "id": "mbc-daegu-stream-1",
+                      "id": "mbc-jeju-stream-1",
                       "name": "Main",
                       "image": null,
                       "stream_links": [
                         {
-                          "id": "mbc-daegu-s1",
+                          "id": "mbc-jeju-s1",
                           "name": "Server 1",
-                          "url": "https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8",
+                          "url": "https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8",
                           "type": "hls",
                           "default": true,
                           "enableP2P": false,
@@ -56528,54 +56876,6 @@
                           "id": "2tv-gruzia-s1",
                           "name": "Server 1",
                           "url": "https://tv.cdn.xsg.ge/gpb-2tv/tracks-v1a1/mono.m3u8?token=tva.org.ua",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "mir-24",
-          "name": "MIR 24",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "mir-24",
-          "tvg_logo": "https://onair.mir24.tv/storage/app/uploads/public/5d6/f65/368/5d6f653687663422591825.jpg",
-          "sources": [
-            {
-              "id": "mir-24-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "mir-24-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "mir-24-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "mir-24-s1",
-                          "name": "Server 1",
-                          "url": "http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8",
                           "type": "hls",
                           "default": true,
                           "enableP2P": false,
@@ -56864,6 +57164,54 @@
                           "id": "asgabat-s1",
                           "name": "Server 1",
                           "url": "https://alpha.tv.online.tm/legacyhls/ch006_720/index.m3u8",
+                          "type": "hls",
+                          "default": true,
+                          "enableP2P": false,
+                          "subtitles": null,
+                          "remote_data": null,
+                          "request_headers": null,
+                          "comments": null
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "remote_data": null
+            }
+          ]
+        },
+        {
+          "id": "balapan",
+          "name": "BALAPAN",
+          "description": null,
+          "label": null,
+          "image": null,
+          "display": "default",
+          "type": "single",
+          "enable_detail": true,
+          "tvg_id": "balapan",
+          "tvg_logo": "",
+          "sources": [
+            {
+              "id": "balapan-src-1",
+              "name": "Source 1",
+              "image": null,
+              "contents": [
+                {
+                  "id": "balapan-content-1",
+                  "name": "Content 1",
+                  "image": null,
+                  "streams": [
+                    {
+                      "id": "balapan-stream-1",
+                      "name": "Main",
+                      "image": null,
+                      "stream_links": [
+                        {
+                          "id": "balapan-s1",
+                          "name": "Server 1",
+                          "url": "https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8",
                           "type": "hls",
                           "default": true,
                           "enableP2P": false,
@@ -58286,1125 +58634,11 @@
       ]
     },
     {
-      "id": "🇺🇦-ukraina",
-      "name": "🇺🇦 Ukraina",
-      "display": "vertical",
-      "image": null,
-      "grid_number": 58,
-      "enable_detail": true,
-      "channels": [
-        {
-          "id": "5-канал",
-          "name": "5 КАНАЛ",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "5kanal-ua",
-          "tvg_logo": "",
-          "sources": [
-            {
-              "id": "5-канал-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "5-канал-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "5-канал-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "5-канал-s1",
-                          "name": "Server 1",
-                          "url": "https://ext.cdn.nashnet.tv/228.0.4.26/index.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "8-канал-ua",
-          "name": "8 КАНАЛ UA",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "pro-vsio",
-          "tvg_logo": "",
-          "sources": [
-            {
-              "id": "8-канал-ua-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "8-канал-ua-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "8-канал-ua-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "8-канал-ua-s1",
-                          "name": "Server 1",
-                          "url": "https://ext.cdn.nashnet.tv/228.0.0.138/index.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "24-канал-ua",
-          "name": "24 КАНАЛ UA",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "",
-          "tvg_logo": "",
-          "sources": [
-            {
-              "id": "24-канал-ua-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "24-канал-ua-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "24-канал-ua-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "24-канал-ua-s1",
-                          "name": "Server 1",
-                          "url": "https://ext.cdn.nashnet.tv/228.0.0.33/index.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "atr",
-          "name": "ATR",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "atr-ua",
-          "tvg_logo": "",
-          "sources": [
-            {
-              "id": "atr-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "atr-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "atr-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "atr-s1",
-                          "name": "Server 1",
-                          "url": "https://ext.cdn.nashnet.tv/228.0.0.49/index.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "lale",
-          "name": "LALE",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "lale",
-          "tvg_logo": "",
-          "sources": [
-            {
-              "id": "lale-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "lale-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "lale-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "lale-s1",
-                          "name": "Server 1",
-                          "url": "https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "megogo-live",
-          "name": "MEGOGO LIVE",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "megogo-live",
-          "tvg_logo": "",
-          "sources": [
-            {
-              "id": "megogo-live-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "megogo-live-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "megogo-live-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "megogo-live-s1",
-                          "name": "Server 1",
-                          "url": "https://ext.cdn.nashnet.tv/228.0.2.214/index.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "milady-television",
-          "name": "MILADY TELEVISION",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "milady-television",
-          "tvg_logo": "",
-          "sources": [
-            {
-              "id": "milady-television-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "milady-television-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "milady-television-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "milady-television-s1",
-                          "name": "Server 1",
-                          "url": "https://ext.cdn.nashnet.tv/228.0.1.45/index.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "uaперший",
-          "name": "UAПЕРШИЙ",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "ua-pershy",
-          "tvg_logo": "",
-          "sources": [
-            {
-              "id": "uaперший-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "uaперший-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "uaперший-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "uaперший-s1",
-                          "name": "Server 1",
-                          "url": "https://ext.cdn.nashnet.tv/228.0.2.45/index.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "апостроф",
-          "name": "АПОСТРОФ",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "apostrof",
-          "tvg_logo": "",
-          "sources": [
-            {
-              "id": "апостроф-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "апостроф-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "апостроф-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "апостроф-s1",
-                          "name": "Server 1",
-                          "url": "https://ext.cdn.nashnet.tv/228.0.2.165/index.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "екотв-ua",
-          "name": "ЕКОТВ UA",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "",
-          "tvg_logo": "",
-          "sources": [
-            {
-              "id": "екотв-ua-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "екотв-ua-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "екотв-ua-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "екотв-ua-s1",
-                          "name": "Server 1",
-                          "url": "https://ext.cdn.nashnet.tv/228.0.1.60/index.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "еспресо",
-          "name": "ЕСПРЕСО",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "espreso-tv",
-          "tvg_logo": "",
-          "sources": [
-            {
-              "id": "еспресо-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "еспресо-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "еспресо-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "еспресо-s1",
-                          "name": "Server 1",
-                          "url": "https://ext.cdn.nashnet.tv/228.0.0.191/index.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "каравантв-ua",
-          "name": "КАРАВАНТВ UA",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "",
-          "tvg_logo": "",
-          "sources": [
-            {
-              "id": "каравантв-ua-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "каравантв-ua-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "каравантв-ua-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "каравантв-ua-s1",
-                          "name": "Server 1",
-                          "url": "https://ext.cdn.nashnet.tv/228.0.2.30/index.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "київ-тб",
-          "name": "КИЇВ ТБ",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "",
-          "tvg_logo": "",
-          "sources": [
-            {
-              "id": "київ-тб-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "київ-тб-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "київ-тб-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "київ-тб-s1",
-                          "name": "Server 1",
-                          "url": "https://ext.cdn.nashnet.tv/228.0.0.15/index.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "надiя-тв",
-          "name": "НАДIЯ ТВ",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "",
-          "tvg_logo": "",
-          "sources": [
-            {
-              "id": "надiя-тв-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "надiя-тв-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "надiя-тв-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "надiя-тв-s1",
-                          "name": "Server 1",
-                          "url": "https://ext.cdn.nashnet.tv/228.0.0.172/index.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "наталі",
-          "name": "НАТАЛІ",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "natali",
-          "tvg_logo": "",
-          "sources": [
-            {
-              "id": "наталі-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "наталі-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "наталі-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "наталі-s1",
-                          "name": "Server 1",
-                          "url": "https://ext.cdn.nashnet.tv/228.0.0.140/index.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "перший-західний",
-          "name": "ПЕРШИЙ ЗАХІДНИЙ",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "pershy-zaxidny",
-          "tvg_logo": "",
-          "sources": [
-            {
-              "id": "перший-західний-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "перший-західний-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "перший-західний-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "перший-західний-s1",
-                          "name": "Server 1",
-                          "url": "https://ext.cdn.nashnet.tv/228.0.0.162/index.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "прямий",
-          "name": "ПРЯМИЙ",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "priamyj",
-          "tvg_logo": "",
-          "sources": [
-            {
-              "id": "прямий-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "прямий-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "прямий-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "прямий-s1",
-                          "name": "Server 1",
-                          "url": "https://ext.cdn.nashnet.tv/228.0.0.122/index.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "рада",
-          "name": "РАДА",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "rada-ua",
-          "tvg_logo": "",
-          "sources": [
-            {
-              "id": "рада-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "рада-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "рада-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "рада-s1",
-                          "name": "Server 1",
-                          "url": "https://ext.cdn.nashnet.tv/228.0.0.24/index.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "сонце",
-          "name": "СОНЦЕ",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "sonce-ua",
-          "tvg_logo": "",
-          "sources": [
-            {
-              "id": "сонце-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "сонце-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "сонце-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "сонце-s1",
-                          "name": "Server 1",
-                          "url": "https://ext.cdn.nashnet.tv/228.0.0.165/index.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "суспільне-київ",
-          "name": "СУСПІЛЬНЕ КИЇВ",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "ua-kyiv",
-          "tvg_logo": "",
-          "sources": [
-            {
-              "id": "суспільне-київ-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "суспільне-київ-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "суспільне-київ-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "суспільне-київ-s1",
-                          "name": "Server 1",
-                          "url": "https://ext.cdn.nashnet.tv/228.0.0.41/index.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "суспільне-крим",
-          "name": "СУСПІЛЬНЕ КРИМ",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "ua-krym",
-          "tvg_logo": "",
-          "sources": [
-            {
-              "id": "суспільне-крим-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "суспільне-крим-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "суспільне-крим-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "суспільне-крим-s1",
-                          "name": "Server 1",
-                          "url": "https://ext.cdn.nashnet.tv/228.0.0.71/index.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "суспільне-культура",
-          "name": "СУСПІЛЬНЕ КУЛЬТУРА",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "kultura-ua",
-          "tvg_logo": "",
-          "sources": [
-            {
-              "id": "суспільне-культура-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "суспільне-культура-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "суспільне-культура-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "суспільне-культура-s1",
-                          "name": "Server 1",
-                          "url": "https://ext.cdn.nashnet.tv/228.0.0.141/index.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "чорноморська-трк",
-          "name": "ЧОРНОМОРСЬКА ТРК",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "",
-          "tvg_logo": "",
-          "sources": [
-            {
-              "id": "чорноморська-трк-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "чорноморська-трк-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "чорноморська-трк-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "чорноморська-трк-s1",
-                          "name": "Server 1",
-                          "url": "https://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "🌐|-thiết-yếu",
       "name": "🌐| Thiết Yếu",
       "display": "vertical",
       "image": null,
-      "grid_number": 59,
+      "grid_number": 58,
       "enable_detail": true,
       "channels": [
         {
@@ -59522,7 +58756,7 @@
       "name": "📦| In The Box",
       "display": "vertical",
       "image": null,
-      "grid_number": 60,
+      "grid_number": 59,
       "enable_detail": true,
       "channels": [
         {
@@ -59735,18 +58969,6 @@
                         {
                           "id": "hollywood-classics-s3",
                           "name": "Server 3",
-                          "url": "https://livevlisctcdnw.seenow.vn/mean/HC/manifest.mpd",
-                          "type": "hls",
-                          "default": false,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        },
-                        {
-                          "id": "hollywood-classics-s4",
-                          "name": "Server 4",
                           "url": "https://toiyeuvietnam.dpdns.org/Start/VMT678_HW",
                           "type": "hls",
                           "default": false,
@@ -59940,105 +59162,9 @@
       "name": "📻| Radio",
       "display": "vertical",
       "image": null,
-      "grid_number": 61,
+      "grid_number": 60,
       "enable_detail": true,
       "channels": [
-        {
-          "id": "nhạc-không-lời",
-          "name": "NHẠC KHÔNG LỜI",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "",
-          "tvg_logo": "https://photo-resize-zmp3.zmdcdn.me/w240_r1x1_jpeg/images/4/8/d/7/48d708f2d914f8c04b1700c0b886dbf5.jpg",
-          "sources": [
-            {
-              "id": "nhạc-không-lời-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "nhạc-không-lời-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "nhạc-không-lời-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "nhạc-không-lời-s1",
-                          "name": "Server 1",
-                          "url": "https://vnno-mb-2-tf-multi-playlist-zmp3.zmdcdn.me/KOY-wvc-pKE/zhls/playback-realtime/audio/1f36d59ae9df008159ce/audio.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "zing-acoustic",
-          "name": "ZING ACOUSTIC",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "",
-          "tvg_logo": "https://photo-zmp3.zmdcdn.me/cover_rect/8/1/d/6/81d6bc7e9ced5d11d01f6da4b440f146.jpg",
-          "sources": [
-            {
-              "id": "zing-acoustic-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "zing-acoustic-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "zing-acoustic-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "zing-acoustic-s1",
-                          "name": "Server 1",
-                          "url": "https://vnno-mb-2-tf-multi-playlist-zmp3.zmdcdn.me/4TX5Vj5v__E/zhls/playback-realtime/audio/9b7b55d7699280ccd983/audio.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
         {
           "id": "zing-bolero",
           "name": "ZING BOLERO",
@@ -60088,8 +59214,8 @@
           ]
         },
         {
-          "id": "zing-cpop",
-          "name": "ZING CPOP",
+          "id": "zing-chạm",
+          "name": "ZING CHẠM",
           "description": null,
           "label": null,
           "image": null,
@@ -60097,27 +59223,27 @@
           "type": "single",
           "enable_detail": true,
           "tvg_id": "",
-          "tvg_logo": "https://photo-zmp3.zmdcdn.me/cover_rect/5/0/8/f/508fb88137284723e67c83b9c9fede28.jpg",
+          "tvg_logo": "https://photo-zmp3.zmdcdn.me/cover/b/1/7/3/b17338c56d4a1505f2c4c412ee385041.jpg",
           "sources": [
             {
-              "id": "zing-cpop-src-1",
+              "id": "zing-chạm-src-1",
               "name": "Source 1",
               "image": null,
               "contents": [
                 {
-                  "id": "zing-cpop-content-1",
+                  "id": "zing-chạm-content-1",
                   "name": "Content 1",
                   "image": null,
                   "streams": [
                     {
-                      "id": "zing-cpop-stream-1",
+                      "id": "zing-chạm-stream-1",
                       "name": "Main",
                       "image": null,
                       "stream_links": [
                         {
-                          "id": "zing-cpop-s1",
+                          "id": "zing-chạm-s1",
                           "name": "Server 1",
-                          "url": "https://vnno-cm-2-tf-multi-playlist-zmp3.zmdcdn.me/nDOW7B2Y4NI/zhls/playback-realtime/audio/97b35e1f625a8b04d24b/audio.m3u8",
+                          "url": "https://multi-playlist-zmp3.zmdcdn.me/eHjZAdAk-sk/zhls/playback-realtime/59a2ee0ed24b3b15625a/index.m3u8",
                           "type": "hls",
                           "default": true,
                           "enableP2P": false,
@@ -60232,8 +59358,8 @@
           ]
         },
         {
-          "id": "zing-kpop",
-          "name": "ZING KPOP",
+          "id": "zing-pladio",
+          "name": "ZING PLADIO",
           "description": null,
           "label": null,
           "image": null,
@@ -60241,27 +59367,27 @@
           "type": "single",
           "enable_detail": true,
           "tvg_id": "",
-          "tvg_logo": "https://photo-zmp3.zmdcdn.me/cover_rect/e/1/8/8/e1887a2c79f9d3d04984905cbf443a29.jpg",
+          "tvg_logo": "https://photo-zmp3.zmdcdn.me/cover_rect/8/1/d/6/81d6bc7e9ced5d11d01f6da4b440f146.jpg",
           "sources": [
             {
-              "id": "zing-kpop-src-1",
+              "id": "zing-pladio-src-1",
               "name": "Source 1",
               "image": null,
               "contents": [
                 {
-                  "id": "zing-kpop-content-1",
+                  "id": "zing-pladio-content-1",
                   "name": "Content 1",
                   "image": null,
                   "streams": [
                     {
-                      "id": "zing-kpop-stream-1",
+                      "id": "zing-pladio-stream-1",
                       "name": "Main",
                       "image": null,
                       "stream_links": [
                         {
-                          "id": "zing-kpop-s1",
+                          "id": "zing-pladio-s1",
                           "name": "Server 1",
-                          "url": "https://vnno-mb-2-tf-multi-playlist-zmp3.zmdcdn.me/XoQlAlw4O08/zhls/playback-realtime/audio/6600baac86e96fb736f8/audio.m3u8",
+                          "url": "https://vnno-cm-8-tf-multi-playlist-zmp3.zmdcdn.me/eHjZAdAk-sk/zhls/playback-realtime/59a2ee0ed24b3b15625a/index.m3u8",
                           "type": "hls",
                           "default": true,
                           "enableP2P": false,
@@ -60376,8 +59502,8 @@
           ]
         },
         {
-          "id": "zing-vpop",
-          "name": "ZING VPOP",
+          "id": "zing-usuk",
+          "name": "ZING USUK",
           "description": null,
           "label": null,
           "image": null,
@@ -60385,219 +59511,29 @@
           "type": "single",
           "enable_detail": true,
           "tvg_id": "",
-          "tvg_logo": "https://photo-zmp3.zmdcdn.me/cover_rect/5/0/8/f/508fb88137284723e67c83b9c9fede28.jpg",
+          "tvg_logo": "https://photo-zmp3.zmdcdn.me/cover_rect/3/1/0/d/310df4f53c1026d4cb2844dc96cc01d3.jpg",
           "sources": [
             {
-              "id": "zing-vpop-src-1",
+              "id": "zing-usuk-src-1",
               "name": "Source 1",
               "image": null,
               "contents": [
                 {
-                  "id": "zing-vpop-content-1",
+                  "id": "zing-usuk-content-1",
                   "name": "Content 1",
                   "image": null,
                   "streams": [
                     {
-                      "id": "zing-vpop-stream-1",
+                      "id": "zing-usuk-stream-1",
                       "name": "Main",
                       "image": null,
                       "stream_links": [
                         {
-                          "id": "zing-vpop-s1",
+                          "id": "zing-usuk-s1",
                           "name": "Server 1",
-                          "url": "https://vnno-mb-2-tf-multi-playlist-zmp3.zmdcdn.me/JB2zPitWC-s/zhls/playback-realtime/audio/6ddadf76e3330a6d5322/audio.m3u8",
+                          "url": "https://vnno-cm-4-tf-multi-playlist-zmp3.zmdcdn.me/5k37-bBNjIU/zhls/playback-realtime/audio/f49e38320477ed29b466/audio.m3u8",
                           "type": "hls",
                           "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "🔴-⚽-gà-vàng-33",
-      "name": "🔴 ⚽ Gà Vàng 33",
-      "display": "vertical",
-      "image": null,
-      "grid_number": 62,
-      "enable_detail": true,
-      "channels": [
-        {
-          "id": "blv-gà-siêu-bệu",
-          "name": "BLV GÀ SIÊU BỆU",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "",
-          "tvg_logo": "https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/GaVang33_logo.png",
-          "sources": [
-            {
-              "id": "blv-gà-siêu-bệu-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "blv-gà-siêu-bệu-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "blv-gà-siêu-bệu-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "blv-gà-siêu-bệu-s1",
-                          "name": "Server 1",
-                          "url": "https://live2.zktsva.app/live/289650.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        },
-                        {
-                          "id": "blv-gà-siêu-bệu-s2",
-                          "name": "Server 2",
-                          "url": "https://live2.zktsva.app/live/289650.flv",
-                          "type": "hls",
-                          "default": false,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "blv-gà-siêu-nhí",
-          "name": "BLV GÀ SIÊU NHÍ",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "",
-          "tvg_logo": "https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/GaVang33_logo.png",
-          "sources": [
-            {
-              "id": "blv-gà-siêu-nhí-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "blv-gà-siêu-nhí-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "blv-gà-siêu-nhí-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "blv-gà-siêu-nhí-s1",
-                          "name": "Server 1",
-                          "url": "https://live2.zktsva.app/live/301263.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        },
-                        {
-                          "id": "blv-gà-siêu-nhí-s2",
-                          "name": "Server 2",
-                          "url": "https://live2.zktsva.app/live/301263.flv",
-                          "type": "hls",
-                          "default": false,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "remote_data": null
-            }
-          ]
-        },
-        {
-          "id": "blv-gà-siêu-tốc",
-          "name": "BLV GÀ SIÊU TỐC",
-          "description": null,
-          "label": null,
-          "image": null,
-          "display": "default",
-          "type": "single",
-          "enable_detail": true,
-          "tvg_id": "",
-          "tvg_logo": "https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/GaVang33_logo.png",
-          "sources": [
-            {
-              "id": "blv-gà-siêu-tốc-src-1",
-              "name": "Source 1",
-              "image": null,
-              "contents": [
-                {
-                  "id": "blv-gà-siêu-tốc-content-1",
-                  "name": "Content 1",
-                  "image": null,
-                  "streams": [
-                    {
-                      "id": "blv-gà-siêu-tốc-stream-1",
-                      "name": "Main",
-                      "image": null,
-                      "stream_links": [
-                        {
-                          "id": "blv-gà-siêu-tốc-s1",
-                          "name": "Server 1",
-                          "url": "https://live2.zktsva.app/live/307240.m3u8",
-                          "type": "hls",
-                          "default": true,
-                          "enableP2P": false,
-                          "subtitles": null,
-                          "remote_data": null,
-                          "request_headers": null,
-                          "comments": null
-                        },
-                        {
-                          "id": "blv-gà-siêu-tốc-s2",
-                          "name": "Server 2",
-                          "url": "https://live2.zktsva.app/live/307240.flv",
-                          "type": "hls",
-                          "default": false,
                           "enableP2P": false,
                           "subtitles": null,
                           "remote_data": null,
@@ -60620,7 +59556,7 @@
       "name": "🔴 ⚽ 🏐 Gà Vàng 24H",
       "display": "vertical",
       "image": null,
-      "grid_number": 63,
+      "grid_number": 61,
       "enable_detail": true,
       "channels": [
         {
